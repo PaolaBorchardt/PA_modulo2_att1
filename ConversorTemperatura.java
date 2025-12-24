@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ConversosTemperatura {
+public class ConversorTemperatura {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
